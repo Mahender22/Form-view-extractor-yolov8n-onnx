@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+.env
+.env.*
+dist/
+build/
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs / caches
+*.log
+*.cache
+
+ShopTicketData/
+
+# Datasets (keep config files only)
+dataset/images/
+dataset/labels/
+!dataset/dataset.yaml
+!dataset/meta.json
+
